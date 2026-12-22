@@ -1,0 +1,28 @@
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 8 tests
+test all_orders_of_three_snapshots ... ok
+test g_laws ... ok
+test delayed_snapshot_is_immutable ... ok
+test observed_delete_is_scoped_to_one_key ... ok
+test boundary_errors_are_atomic ... ok
+test pn_laws ... ok
+test or_laws ... ok
+test run_seven_scenarios ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
